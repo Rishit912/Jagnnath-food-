@@ -1,0 +1,10 @@
+{
+  "description": "Shop curated Gujarati recipe kits with pre-portioned ingredients, guided recipes, delivery tracking, and convenient checkout for authentic home cooking.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
